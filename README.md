@@ -34,7 +34,7 @@ A PyQt5 application that reads OpenStreetMap PBF data and visualizes amenity sta
 ## Usage
 
 1. **Ensure you have the OSM PBF file:**
-   - The application expects `new-york.osm.pbf` in the project directory
+   - The application expects `new-york.osm.pbf` in the project directory, download it from https://download.geofabrik.de/north-america/us/new-york-latest.osm.pbf
    - You can replace this with any other OSM PBF file by updating the path in `main.py` (line 50)
 
 2. **Run the application:**
